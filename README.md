@@ -59,6 +59,8 @@ The linear regression model achieved an R² score of 0.76 on the test dataset.
 - `data/raw/` — original datasets
 - `data/processed/` — cleaned and merged dataset
 - `global_life_expectancy_analysis.ipynb` — main analysis
+- `Data_Sources.md` — detailed information about data sources
+- `requirements.txt` — required Python libraries
 
 ## Conclusion
 
